@@ -3,7 +3,24 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ ## 📌 About Me
+
+I'm **Roshan Bhagat**, an Automation & Robotics Engineering student passionate about building intelligent machines, autonomous robotic systems, and next-generation automation technologies.
+
+I specialize in exploring the intersection of **Robotics, Artificial Intelligence, Embedded Systems, and Industrial Automation**, with a strong focus on ROS 2, autonomous navigation, robotic manipulation, and real-world engineering applications.
+
+- 🤖 Exploring ROS 2, SLAM, Nav2, Gazebo, and autonomous robotics.
+- 🦾 Developing Autonomous Mobile Robots (AMRs) and robotic manipulator systems.
+- 💻 Programming with Python, C, C++, and Java.
+- ⚙️ Working with PLC programming, industrial automation, and control systems.
+- 🔌 Building embedded applications using ESP32, Arduino, and Raspberry Pi.
+- 🧠 Exploring AI, Machine Learning, and Computer Vision for robotics.
+- 🚀 Robotics Engineer Intern at The Innovation Story (TIS).
+- 🏆 AIR 1 – National Entrepreneurship Challenge, E-Cell IIT Bombay.
+
+Beyond engineering, I'm the **Founder of RossInc Robotics**, where I explore and share developments in robotics, AI, and the future of automation.
+
+**My Goal:** To bridge the gap between intelligent software and physical machines by developing practical, scalable, and autonomous robotic solutions.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
